@@ -2,7 +2,7 @@
 agp = "9.5.3"
 kotlin = "2.4.21"
 compose-bom = "2026.06.01"
-haze = "1.6.2"
+haze = "1.7.3"
 activity-compose = "1.12.2"
 core-ktx = "1.18.0"
 junit = "4.13.2"
@@ -18,8 +18,6 @@ compose-foundation = { module = "androidx.compose.foundation:foundation" }
 activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity-compose" }
 core-ktx = { module = "androidx.core:core-ktx", version.ref = "core-ktx" }
 haze = { module = "dev.chrisbanes.haze:haze", version.ref = "haze" }
-haze-glass = { module = "dev.chrisbanes.haze:haze-glass", version.ref = "haze" }
-haze-glass-material3 = { module = "dev.chrisbanes.haze:haze-glass-material3", version.ref = "haze" }
 junit = { module = "junit:junit", version.ref = "junit" }
 
 [plugins]
