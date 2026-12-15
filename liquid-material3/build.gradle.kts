@@ -27,6 +27,5 @@ dependencies {
     implementation(libs.compose.foundation)
     api(project(":liquid-core"))
     api(project(":liquid-glass"))
-    implementation(libs.haze.glass.material3)
     testImplementation(libs.junit)
 }
