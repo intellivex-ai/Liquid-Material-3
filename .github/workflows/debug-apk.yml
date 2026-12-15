@@ -34,7 +34,7 @@ jobs:
       - name: Accept Android SDK licenses and install compile SDK
         run: |
           yes | sdkmanager --licenses
-          sdkmanager "platforms;android-37"
+          sdkmanager --channel=1 "platforms;android-37"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
