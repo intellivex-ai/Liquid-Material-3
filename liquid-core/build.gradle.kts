@@ -5,11 +5,7 @@ plugins {
 
 android {
     namespace = "dev.liquidmaterial.core"
-    compileSdk {
-        version = release(37) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 36
 
     defaultConfig {
         minSdk = 26
