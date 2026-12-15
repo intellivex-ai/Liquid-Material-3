@@ -1,10 +1,11 @@
 [versions]
-agp = "9.0.0"
-kotlin = "2.4.20"
+agp = "9.5.3"
+kotlin = "2.4.21"
 compose-bom = "2026.12.00"
 haze = "2.2.0"
 activity-compose = "1.13.0"
-core-ktx = "1.17.0"
+core-ktx = "1.19.1"
+junit = "4.13.2"
 
 [libraries]
 compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
@@ -19,9 +20,9 @@ core-ktx = { module = "androidx.core:core-ktx", version.ref = "core-ktx" }
 haze = { module = "dev.chrisbanes.haze:haze", version.ref = "haze" }
 haze-glass = { module = "dev.chrisbanes.haze:haze-glass", version.ref = "haze" }
 haze-glass-material3 = { module = "dev.chrisbanes.haze:haze-glass-material3", version.ref = "haze" }
+junit = { module = "junit:junit", version.ref = "junit" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 android-library = { id = "com.android.library", version.ref = "agp" }
-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
