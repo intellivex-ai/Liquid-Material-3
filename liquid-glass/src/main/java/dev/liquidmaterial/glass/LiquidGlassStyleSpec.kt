@@ -85,9 +85,10 @@ fun resolveLiquidGlassStyleSpec(
         else -> defaultSpec.tint
     }
     val resolvedBlur = if (config.blurRadius != Dp.Unspecified) config.blurRadius else defaultSpec.blurRadius
+    val configuredRefraction = config.refractionStrength
     val resolvedRefraction = when {
         !config.refractionEnabled || config.reducedTransparency -> 0f
-        config.refractionStrength != null -> config.refractionStrength
+        configuredRefraction != null -> configuredRefraction
         else -> defaultSpec.refractionStrength
     }
     return defaultSpec.copy(
