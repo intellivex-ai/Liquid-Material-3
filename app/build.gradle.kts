@@ -5,7 +5,11 @@ plugins {
 
 android {
     namespace = "dev.liquidmaterial.demo"
-    compileSdk = 36
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "dev.liquidmaterial.demo"
